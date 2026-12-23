@@ -7,9 +7,9 @@
   "license": "MIT",
   "author": {
     "name": "Sayeem Kabir",
-    "email": "sayeemkabir@users.noreply.github.com"
+    "email": "126334725+lowbattery-dev@users.noreply.github.com"
   },
-  "homepage": "https://github.com/sayeemkabir/monetization",
+  "homepage": "https://github.com/lowbattery-dev/monetization",
   "scripts": {
     "start": "electron .",
     "icons": "node scripts/make-icons.js",
